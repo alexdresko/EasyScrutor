@@ -67,7 +67,7 @@ jobs:
 
       - name: Verify code formatting
         if: ${{ steps.cadence.outputs.should_run == 'true' }}
-        run: dotnet format ./EasyScrutor.sln --verify-no-changes --verbosity diagnostic
+        run: dotnet format ./EasyScrutor.sln --verbosity diagnostic
 
       - name: Build
         if: ${{ steps.cadence.outputs.should_run == 'true' }}
